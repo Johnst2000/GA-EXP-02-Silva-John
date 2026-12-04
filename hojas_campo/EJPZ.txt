@@ -1,0 +1,5 @@
+grupo 4 – ejpz
+kenny españa hablo sobre tcp y udp y explico como se usan para la comunicacion entre aplicaciones. relaciono el tema con el proyecto jobfinder. mostro una practica usando udp desde la terminal y tambien una prueba de websocket donde se podia ver la conexion desde las herramientas del navegador
+luis jeremy jaramillo explico como estaba formada la arquitectura de jobfinder. menciono angular, spring boot y postgresql. tambien hablo sobre rest y websocket y mostro como funcionaban las notificaciones entre las partes del sistema
+heiner zambrano hablo sobre cap y pacelc y explico como pueden afectar al sistema cuando ocurre un fallo en la base de datos. mostro una simulacion donde se presentaba un problema con postgresql y explico que pasaba con las lecturas y escrituras
+luis alberto paca hablo sobre la tolerancia a fallos y explico el uso de heartbeats y backoff. mostro una practica donde apagaba y volvia a iniciar websocket para ver como se recuperaba la conexion. tambien hizo una comparacion con paginas como linkedin y computrabajo
