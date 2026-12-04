@@ -4,74 +4,106 @@
 \usepackage[spanish]{babel}
 \usepackage[margin=2cm]{geometry}
 \usepackage{booktabs,array,url,hyperref,enumitem}
+\renewcommand{\arraystretch}{1.2}
 \begin{document}
 \begin{center}
 {\large Universidad Técnica Estatal de Quevedo}\\
 Facultad de Ciencias de la Computación -- Carrera de Software\\
-Aplicaciones Distribuidas (ISR-701), paralelo A\\
+Aplicaciones Distribuidas (ISR-701), paralelo A\\[3pt]
 \textbf{GA-EXP-02 -- Informe de coevaluación de exposiciones}\\
-Estudiante: John Jairo Silva Triviño -- Fecha de la sesión: (completar)
+Estudiante: John Jairo Silva Triviño -- Fecha de la sesión: 3 de diciembre de 2026
 \end{center}
-% NOTA: si el docente publicó Plantilla_Coevaluacion_EXP.tex en el SGA, usa esa y pega allí estas secciones.
-% Duplica la sección siguiente por cada equipo observado (todos menos el tuyo).
-\section{Equipo GGHL}
+
+\noindent Las hojas de campo de esta sesión están en \texttt{hojas\_campo/} (\texttt{CCEG.txt}, \texttt{EJPZ.txt} y \texttt{LMRT\_Byron.txt}), tomadas durante la exposición en bloc de notas y sin modificar.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%% CCEG
+\section{Equipo CCEG (grupo 3)}
 \subsection*{Identificación}
-\begin{tabular}{@{}p{4cm}p{10cm}@{}}
+\begin{tabular}{@{}p{4cm}p{11.8cm}@{}}
 Evaluador & Silva Triviño John Jairo\\
-Equipo del evaluador & (completar: equipo y tema que expuso)\\
-Equipo evaluado & (como aparece en la tabla 1)\\
-Tema & (código T1--T7 y título)\\
-Fecha y horas & (fecha, inicio, fin)\\
+Equipo del evaluador & MPSZ, tema T5: Pub/Sub (MQTT, JMS y AMQP)\\
+Equipo evaluado & CCEG (grupo 3)\\
+Tema & T6: Servicios y microservicios SOAP/REST\\
+Fecha y horas & 3 de diciembre de 2026. Hora de inicio y de fin: no anotadas\\
 \end{tabular}
 \subsection*{Niveles y evidencias}
-\begin{tabular}{@{}lcp{11cm}@{}}
+\begin{tabular}{@{}lcp{12.2cm}@{}}
 \toprule
-Dim. & Nivel & Evidencia observada (diapositiva, minuto, concepto, error, salida, pregunta)\\
+Dim. & Nivel & Evidencia observada\\
 \midrule
-D1 & & \\
-D2 & & \\
-D3 & & \\
-D4 & & \\
-D5 & & \\
-D6 & & \\
+D1 & 3 & Kevin expuso REST aplicado a la consulta de turnos de la RTV; Joseph expuso SOAP, WSDL y XML; Juliana mostró una validación SOAP de reservas. Hubo práctica con Spring Boot y PostgreSQL y se comparó SOAP con REST. No anoté criterios medibles en la comparación.\\
+D2 & 3 & Kevin explicó el método GET y los códigos de respuesta 200, 404, 401 y 403. Joseph explicó SOAP, WSDL, XML y los posibles fallos del servicio. Juliana explicó la respuesta 200 y el SOAP fault 500. Se mencionaron CAP y PACELC y la coordinación cuando dos nodos intentan confirmar el mismo cupo. No anoté errores técnicos.\\
+D3 & 3 & Práctica con Spring Boot y PostgreSQL: la consulta de un turno daba respuestas distintas si era propio, ajeno o sin sesión iniciada. Prueba SOAP: una reserva completa fue aceptada y otra sin hora de fin dio error. No anoté una comparación con criterios medibles.\\
+D4 & 3 & Juliana explicó cuándo utilizar SOAP o REST: SOAP sirve cuando el proveedor trabaja con WSDL y REST puede usarse para consultar recursos. Dejaron la idea de consultar la agenda del laboratorio antes de confirmar un cupo. Joseph aclaró que si no hay respuesta no significa que el título sea inválido, y Juliana que una caída del servicio no es lo mismo que un rechazo.\\
+D5 & 3 & Khriz Coronel no se presentó, por lo que no expusieron todos los integrantes. No anoté la hora de inicio ni de fin, por lo que no pude verificar el tiempo.\\
+D6 & 2 & No anoté las fuentes de las diapositivas durante la sesión; por eso asigné un nivel conservador.\\
 \bottomrule
 \end{tabular}
 \subsection*{Nota sugerida}
-(cuenta completa: $\frac{10 n_1+20 n_2+15 n_3+20 n_4+25 n_5+10 n_6}{4}\times 0{,}1 = \dots$)
+$\frac{10\cdot 3+20\cdot 3+15\cdot 3+20\cdot 3+25\cdot 3+10\cdot 2}{4}\times 0{,}1=\frac{290}{4}\times 0{,}1=7{,}25$
 \subsection*{Retroalimentación}
-Fortaleza: \dots\\
-Mejora: \dots
+\textbf{Fortaleza:} explicaron con ejemplos prácticos el funcionamiento de SOAP y REST y sus respuestas.\\
+\textbf{Mejora:} que todos los integrantes participen en la exposición y que se profundice un poco más en las comparaciones entre los servicios.
 
-
-\section{Equipo LMRT}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%% EJPZ
+\section{Equipo EJPZ (grupo 4)}
 \subsection*{Identificación}
-\begin{tabular}{@{}p{4cm}p{10cm}@{}}
+\begin{tabular}{@{}p{4cm}p{11.8cm}@{}}
 Evaluador & Silva Triviño John Jairo\\
-Equipo del evaluador & (completar: equipo y tema que expuso)\\
-Equipo evaluado & (como aparece en la tabla 1)\\
-Tema & (código T1--T7 y título)\\
-Fecha y horas & (fecha, inicio, fin)\\
+Equipo del evaluador & MPSZ, tema T5: Pub/Sub (MQTT, JMS y AMQP)\\
+Equipo evaluado & EJPZ (grupo 4)\\
+Tema & T4: Sockets TCP/UDP y WebSockets\\
+Fecha y horas & 3 de diciembre de 2026. Hora de inicio: no anotada. Hora de fin: 9:10\\
 \end{tabular}
 \subsection*{Niveles y evidencias}
-\begin{tabular}{@{}lcp{11cm}@{}}
+\begin{tabular}{@{}lcp{12.2cm}@{}}
 \toprule
-Dim. & Nivel & Evidencia observada (diapositiva, minuto, concepto, error, salida, pregunta)\\
+Dim. & Nivel & Evidencia observada\\
 \midrule
-D1 & & \\
-D2 & & \\
-D3 & & \\
-D4 & & \\
-D5 & & \\
-D6 & & \\
+D1 & 4 & Kenny España expuso TCP y UDP y los relacionó con el proyecto JobFinder; Luis Jeremy Jaramillo explicó la arquitectura de JobFinder (Angular, Spring Boot y PostgreSQL), REST y WebSocket; Heiner Zambrano expuso CAP y PACELC; Luis Alberto Paca expuso tolerancia a fallos. Hubo demostraciones en vivo y comparaciones entre alternativas.\\
+D2 & 3 & Explicaron TCP y UDP y sus diferencias, REST, WebSocket, CAP y PACELC, y heartbeats y backoff. No anoté errores técnicos.\\
+D3 & 3 & Demostraciones: una práctica con UDP desde la terminal y una prueba de WebSocket visible en las herramientas del navegador (Kenny); una simulación de un problema con PostgreSQL, explicando lecturas y escrituras (Heiner); apagado y reinicio de WebSocket para ver la recuperación de la conexión (Luis Alberto). Las comparaciones no tenían criterios medibles.\\
+D4 & 3 & Heiner explicó cómo CAP y PACELC afectan al sistema cuando falla la base de datos. Luis Alberto comparó con páginas como LinkedIn y Computrabajo. No anoté cuándo usar y cuándo no cada tecnología.\\
+D5 & 3 & Expusieron los cuatro integrantes. No anoté la hora de inicio, por lo que no pude verificar el tiempo, ni anoté preguntas y respuestas.\\
+D6 & 2 & No anoté las fuentes de las diapositivas durante la sesión; por eso asigné un nivel conservador.\\
 \bottomrule
 \end{tabular}
 \subsection*{Nota sugerida}
-(cuenta completa: $\frac{10 n_1+20 n_2+15 n_3+20 n_4+25 n_5+10 n_6}{4}\times 0{,}1 = \dots$)
+$\frac{10\cdot 4+20\cdot 3+15\cdot 3+20\cdot 3+25\cdot 3+10\cdot 2}{4}\times 0{,}1=\frac{300}{4}\times 0{,}1=7{,}5$
 \subsection*{Retroalimentación}
-Fortaleza: \dots\\
-Mejora: \dots
+\textbf{Fortaleza:} abordaron varios conceptos importantes y realizaron comparaciones entre tecnologías.\\
+\textbf{Mejora:} explicar algunos conceptos con ejemplos más sencillos y prácticos, y mostrar comparaciones con criterios medibles.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%% LMRT Byron
+\section{Equipo LMRT (exposición de Byron Loor)}
+\subsection*{Identificación}
+\begin{tabular}{@{}p{4cm}p{11.8cm}@{}}
+Evaluador & Silva Triviño John Jairo\\
+Equipo del evaluador & MPSZ, tema T5: Pub/Sub (MQTT, JMS y AMQP)\\
+Equipo evaluado & LMRT, integrante Byron Loor\\
+Tema & Llamadas bloqueantes y no bloqueantes\\
+Fecha y horas & 3 de diciembre de 2026. Inicio: 9:33. Fin: 9:42\\
+\end{tabular}
+\subsection*{Niveles y evidencias}
+\begin{tabular}{@{}lcp{12.2cm}@{}}
+\toprule
+Dim. & Nivel & Evidencia observada\\
+\midrule
+D1 & 3 & Byron expuso las llamadas bloqueantes y no bloqueantes con una práctica en Java, los fallos entre servicios, CAP y PACELC, y formas de recuperación. Expuso al final de la clase.\\
+D2 & 3 & Explicó que las llamadas bloqueantes esperan la respuesta y las no bloqueantes permiten continuar mientras llega. Explicó CAP y PACELC y los reintentos ante un problema. No anoté errores técnicos.\\
+D3 & 3 & Práctica en Java con dos terminales (servidor y cliente): mostró el funcionamiento de las llamadas y qué pasaba cuando el servidor se demoraba. Caso de fallo: el servicio B deja de responder, se produce un error y se debe recuperar el servicio para volver a consultar. No anoté una comparación con criterios medibles.\\
+D4 & 3 & Explicó un ejemplo con un cliente y dos servicios y qué pasaría si uno de ellos falla, junto con formas de recuperación y reintentos. No anoté cuándo usar y cuándo no cada tipo de llamada.\\
+D5 & 3 & Expuso de 9:33 a 9:42 (9 minutos). No anoté preguntas y respuestas.\\
+D6 & 2 & No anoté las fuentes de las diapositivas durante la sesión; por eso asigné un nivel conservador.\\
+\bottomrule
+\end{tabular}
+\subsection*{Nota sugerida}
+$\frac{10\cdot 3+20\cdot 3+15\cdot 3+20\cdot 3+25\cdot 3+10\cdot 2}{4}\times 0{,}1=\frac{290}{4}\times 0{,}1=7{,}25$
+\subsection*{Retroalimentación}
+\textbf{Fortaleza:} relacionó la teoría con una práctica en Java y explicó los problemas que pueden ocurrir entre servicios.\\
+\textbf{Mejora:} explicar algunos conceptos con más ejemplos de aplicación y justificar mejor las alternativas presentadas.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%% IA
 \section{Declaración de uso de inteligencia artificial}
-(completar con la verdad: qué herramienta usaste, si la usaste, y para qué. Las evidencias son lo que observaste.)
+Usé Claude (Anthropic, modelo Sonnet 5.5) para separar mis notas de campo en un archivo por equipo, pasar mis observaciones, niveles y retroalimentación al formato \LaTeX{} de este informe, comprobar la aritmética de la nota con la fórmula de la guía y compilar el PDF. Los niveles, las observaciones y la retroalimentación son míos y salen de mis hojas de campo; no usé IA para decidir los niveles.
 \end{document}

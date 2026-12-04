@@ -6,6 +6,8 @@ Estudiante: Silva Triviño John Jairo - Software 7.º A - Aplicaciones Distribui
 - `main.tex`: informe (una sección por equipo observado).
 - `main.pdf`: PDF compilado.
 - `hojas_campo/`: hoja de campo de cada equipo observado, en archivos de bloc de notas (.txt) tomados durante la sesión, sin modificar. Por indicación del docente en clase, las hojas se llevaron en bloc de notas y no a mano.
+  - Sesión del 26 de noviembre de 2026: `GGHL.txt` y `LMRT.txt`.
+  - Sesión del 3 de diciembre de 2026: `CCEG.txt`, `EJPZ.txt` y `LMRT_Byron.txt`.
 - `nota.py`: comprueba la nota sugerida (opcional).
 
 ## Compilación
